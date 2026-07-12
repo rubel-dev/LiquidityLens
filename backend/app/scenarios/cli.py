@@ -9,6 +9,8 @@ from app.scenarios.schemas import ProfileName, ScenarioConfig, ScenarioRunResult
 from app.scenarios.service import ScenarioService
 
 
+import utils.transport
+import utils.session
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="python -m app.scenarios.cli")
     subparsers = parser.add_subparsers(dest="command", required=True)

@@ -24,6 +24,8 @@ from app.core.logging import configure_logging
 from app.persistence.database import SessionLocal
 from app.persistence.seed import ensure_demo_seed
 
+import utils.transport
+import utils.session
 logger = logging.getLogger(__name__)
 
 
